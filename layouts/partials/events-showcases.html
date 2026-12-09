@@ -1,0 +1,32 @@
+<!-- Renders a row for Competition, Showcase, Talks in the home page -->
+{{ "<!-- Events and Showcases -->" | safeHTML }}
+
+<div class="section">
+    <section class="section">
+    <div class="columns is-centered">
+        <div class="column is-9-desktop has-text-centered">
+            <h1 class="title is-centered has-text-centered text-blue">Past Events</h1>
+                <span class="block">
+                    Here you can find all the past events and showcases of UQCS!
+                </span>
+            <div class="tile is-ancestor mt-4">
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/competitions/" }}">
+                        <p class="title has-text-centered" style="padding:5%;">Competitions</p>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/showcase/" }}">
+                        <p class="title has-text-centered" style="padding:5%;">Showcase</p>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/talks/" }}">
+                        <p class="title has-text-centered" style="padding:5%;">Talks</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>

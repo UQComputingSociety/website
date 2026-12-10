@@ -1,11 +1,32 @@
 {{ "<!-- Upcoming Events -->" | safeHTML }}
 
-<div class="section uqcs-background is-dark">
-
+<div class="section">
     <div class="columns is-centered">
-        <div class="column has-text-centered is-8-desktop text-white">
+        <div class="column is-9-desktop has-text-centered">
+            <div class="tile is-ancestor">
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/competitions/" }}">
+                        <p class="title has-text-centered">Competitions</p>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/showcase/" }}">
+                        <p class="title has-text-centered">Showcase</p>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box button-box has-text-centered" href="{{ relURL "/talks/" }}">
+                        <p class="title has-text-centered">Talks</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr style="margin:2.25rem;"/>
+    <div class="columns is-centered">
+        <div class="column has-text-centered is-8-desktop">
             <h1 class="title is-centered has-text-centered text-blue">Upcoming Events</h1>
-            <span class="block text-white">
+            <span class="block">
                 Here is what is coming up with UQCS!
             </span>
 

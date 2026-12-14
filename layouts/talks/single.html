@@ -1,0 +1,33 @@
+{{ define "main" }}
+<div class="section columns is-centered">
+  <section class="column is-6">
+
+    <div class="block">
+      <figure class="image is-16by9">
+        <iframe class="has-ratio"
+          title="{{ .Title }}"
+          src="https://www.youtube.com/embed/{{ .Params.youtube }}"
+          allowfullscreen></iframe>
+      </figure>
+    </div>
+
+    <h1 class="title is-3">{{ .Title }}</h1>
+    <p class="subtitle is-4">{{ .Params.presenter }}</p>
+    <p class="subtitle is-6">{{ .Date.Format "2 January 2006" }}</p>
+
+    <div class="content">
+      {{ .Content }}
+
+      {{ with .Params.resources }}
+      <h3>Resources</h3>
+      <ul>
+        {{ range . }}
+        <li><a href="{{ .url }}">{{ .name }}</a></li>
+        {{ end }}
+      </ul>
+      {{ end }}
+    </div>
+
+  </section>
+</div>
+{{ end }}

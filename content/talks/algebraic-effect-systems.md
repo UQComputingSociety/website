@@ -1,5 +1,5 @@
 ---
-title: "Algebraic Effect Systems | Lightning Talks Double Feature"
+title: "Algebraic Effect Systems"
 presenter: "Luna Borella"
 date: 2026-08-27
 youtube: "N29oDgMCVzw"

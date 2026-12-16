@@ -2,19 +2,18 @@
 <section class="section">
     <div class="container is-size-5">
         <div class="columns is-centered">
-            <div class="column is-12 is-8-desktop">
+            <div class="column is-12 is-8-desktop content">
 
                 {{ range .Pages.GroupByDate "2006" }}
                 <div class="block has-text-centered">
-                    <h1 class="title is-2">UQCS Tech Talks {{ .Key }}</h1>
+                    <h2 class="title is-3">{{ .Key }} Talks</h2>
                 </div>
 
                 {{ range .Pages }}
-                <h3 class="title is-4">
+                <h3 class="title is-4 mb-0">
                     <a href="{{ .Permalink }}">{{ .Title }}</a>
                 </h3>
                 <p>with {{ .Params.presenter }}</p>
-                <br/>
                 {{ end }}
                 {{ end }}
 

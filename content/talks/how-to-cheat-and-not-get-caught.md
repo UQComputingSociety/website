@@ -1,5 +1,5 @@
 ---
-title: "How to Cheat and Not Get Caught | Lightning Talks Double Feature"
+title: "How to Cheat and Not Get Caught"
 presenter: "Alex Arthur"
 date: 2026-08-27
 youtube: "OnLMA-jW8-A"

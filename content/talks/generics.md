@@ -1,5 +1,5 @@
 ---
-title: "Generics"
+title: "Generic<S>"
 presenter: "Hayden Brown"
 date: 2026-09-17
 youtube: "ZhVsb_cEugU"
